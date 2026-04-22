@@ -1,5 +1,6 @@
 @import 'tailwindcss';
 @plugin "@tailwindcss/typography";
+@source "../notwatching/hugo_stats.json";
 
 @import './shared/_fontawesome-free.css';
 @import './shared/_pagination.css';
