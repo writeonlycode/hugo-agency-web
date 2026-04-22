@@ -4,6 +4,7 @@ resources/_gen/
 
 # Hugo caches
 .hugo_build.lock
+hugo_stats.json
 
 # Node.js
 node_modules/
