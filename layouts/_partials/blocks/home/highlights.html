@@ -8,9 +8,9 @@
         {{ with .button }}
           <div class="flex items-center justify-center">
             {{ if (eq (mod $i 2) 0)}}
-              {{ partial "components/button/primary" (dict "label" .label "link" .link)}}
+              {{ partial "components/button/primary" (dict "label" .label "href" .link)}}
             {{ else }}
-              {{ partial "components/button/outline" (dict "label" .label "link" .link)}}
+              {{ partial "components/button/outline" (dict "label" .label "href" .link)}}
             {{ end }}
           </div>
         {{ end }}
