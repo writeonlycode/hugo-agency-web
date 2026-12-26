@@ -1,5 +1,15 @@
 theme: "github.com/writeonlycode/hugo-agency-web"
-languageCode: "en-us"
+locale: "en-us"
+
+security:
+  exec:
+    allow:
+      - '^(dart-)?sass$'
+      - '^go$'
+      - '^git$'
+      - '^node$'
+      - '^postcss$'
+      - '^tailwindcss$'
 
 build:
   buildStats:
@@ -13,8 +23,8 @@ build:
       target: 'css'
 
 module:
-  hugo_version:
-    min: "0.147.8"
+  hugoVersion:
+    min: "0.158.0"
 
   imports:
     - path: github.com/writeonlycode/hugo-agency-web
