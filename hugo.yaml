@@ -23,8 +23,8 @@ build:
       target: 'css'
 
 module:
-  hugo_version:
     min: "0.147.8"
+  hugoVersion:
 
   imports:
     - path: github.com/writeonlycode/hugo-agency-web
